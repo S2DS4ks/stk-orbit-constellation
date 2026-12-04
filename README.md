@@ -2,6 +2,8 @@
 
 [简体中文](README_CN.md)
 
+**Technical stack** · STK, MATLAB, COM automation
+
 ## Project Overview
 
 Orbital mechanics coursework using STK scenarios and MATLAB automation.
@@ -36,7 +38,7 @@ Historical simulation reports cover coverage, links, attitude, perturbations and
 
 ## Repository Structure
 
-This entry contains the English and Chinese technical summaries. The corresponding local evidence package holds the supporting files and replay artifacts where available.
+This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
 
 ## Installation and Usage
 
