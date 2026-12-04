@@ -2,13 +2,11 @@
 
 [简体中文](README_CN.md)
 
-**Technical stack** · STK, MATLAB, COM automation
-
-## Project Overview
-
 Orbital mechanics coursework using STK scenarios and MATLAB automation.
 
-## System Architecture
+**Technical stack** · STK, MATLAB, COM automation
+
+## System architecture
 
 ```mermaid
 flowchart LR
@@ -19,35 +17,22 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+## Coverage and transfer scenarios
 
-## Mathematical Modeling
+The MATLAB scripts use STK automation for grid revisit, Walker constellation coverage and maneuver examples. A revisit statistic depends on the analysis interval, grid resolution and access rules. For the transfer example, the velocity difference is taken at a common position and uses a consistent unit system.
 
 $$
-v=\sqrt{\mu(2/r-1/a)}
+v_1=\sqrt{\mu/r_1},\quad v_{t,1}=\sqrt{\mu(2/r_1-1/a_t)},\quad a_t=(r_1+r_2)/2
 $$
 
-## Algorithms and Implementation
+## Existing results and validation boundary
 
-The inputs are orbital elements and scenario geometry. MATLAB automates grid revisit, Walker coverage and maneuver scenarios through STK interfaces.
+The archived outputs are scenario simulations. The precise STK setup, propagator and access rules determine repeatability. No new STK replay was performed.
 
-## Experimental or Simulation Results
+## How to run
 
-Historical simulation reports cover coverage, links, attitude, perturbations and transfers. Outputs are scenario-dependent.
+The public edition is a technical study. Executing the original workflow requires the original inputs, software and applicable permissions.
 
+## Evidence and provenance
 
-
-## Repository Structure
-
-This public edition includes bilingual technical notes and a system diagram. The setup section describes the historical engineering environment and entry points.
-
-## Installation and Usage
-
-MATLAB and the licensed STK version matching the script's COM ProgID. Review Exp15 scripts and Exp16.m before connecting to STK.
-
-## References and Attribution
-
-Exp15_MaxRevisit_Grid.m, Exp15_Walker_Coverage.m, Exp16.m and archived scenario reports.
-
-Course reports include collaborators and third-party handouts. Confirm authorship and inspect each scenario before releasing it.
-
-Redistribution of source artifacts is subject to their respective owners' permission.
+Sources: archived STK and MATLAB course reports and scripts for coverage and transfers.
